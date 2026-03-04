@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  osmocombb:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: osmocombb
+    privileged: true
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./data:/data
+    working_dir: /app/osmocom-bb/src
+    command: bash
