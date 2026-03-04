@@ -1,5 +1,5 @@
-IMAGE_NAME=osmocombb
-TAG=latest
+IMAGE_NAME=osmocombb-img
+TAG=v1
 
 build:
 	docker build -t $(IMAGE_NAME):$(TAG) .
