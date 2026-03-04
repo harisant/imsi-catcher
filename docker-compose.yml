@@ -2,6 +2,7 @@ version: "3.8"
 
 services:
   osmocombb:
+    image: osmocombb-img:v1
     build:
       context: .
       dockerfile: Dockerfile
